@@ -5,7 +5,7 @@
 ## Epics
 * [Deploy Jenkins](https://github.com/SerhiiD/cicd01/wiki/Project-plan#deploy-jenkins)
 * [Describe pipelines](https://github.com/SerhiiD/cicd01/wiki/Project-plan#describe-pipelines)
-* [Deploy quality gates infrastructure](https://github.com/SerhiiD/cicd01/wiki/Project-plan#deploy-quality-gate-infrastructure)
+* [Deploy quality gates](https://github.com/SerhiiD/cicd01/wiki/Project-plan#deploy-quality-gate-infrastructure)
 
 ***
 
@@ -19,6 +19,6 @@
 #### User stories
  * 
 
-### Deploy quality gates infrastructure
+### Deploy quality gates
 #### User stories
 * 
