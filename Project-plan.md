@@ -1,5 +1,4 @@
-# Expected product - fully automated CI/CD infrastructure set up
-# Expected product - Infrastructure as Code described CI/CD.
+# Expected product - Infrastructure as Code described CI/CD
 ## Epics
 * Deploy Jenkins
 * Describe pipelines
@@ -7,15 +6,14 @@
 
 ## Deploy Jenkins
 ### User stories
-* Create ECS cluster
 * Create ECR
-* Deploy container with Jenkins image
+* Create ECS cluster
+* Deploy container with Jenkins
 
 ## Describe pipelines
 ### User stories
+ * 
 
 ## Deploy quality gate infrastructure
 ### User stories
-
-
-
+* 
