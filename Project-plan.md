@@ -19,6 +19,6 @@
 #### User stories
  * 
 
-### Deploy quality gate infrastructure
+### Deploy quality gates infrastructure
 #### User stories
 * 
