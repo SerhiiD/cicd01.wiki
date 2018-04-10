@@ -1,7 +1,7 @@
 # Expected product - Infrastructure as Code described CI/CD
 ## Epics
 * [Deploy Jenkins](https://github.com/SerhiiD/cicd01/wiki/Project-plan#deploy-jenkins)
-* Describe pipelines
+* [Describe pipelines](https://github.com/SerhiiD/cicd01/wiki/Project-plan#describe-pipelines)
 * Deploy quality gates infrastructure
 
 
