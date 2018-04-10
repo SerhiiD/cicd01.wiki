@@ -10,5 +10,11 @@
 * Create ECR
 * Deploy container with Jenkins image
 
+## Describe pipelines
+### User stories
+
+## Deploy quality gate infrastructure
+### User stories
+
 
 
