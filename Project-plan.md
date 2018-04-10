@@ -1,5 +1,5 @@
 # Expected product - fully automated CI/CD infrastructure set up
-# Expected product - Infrastructure as Code described CI/CD infrastructure.
+# Expected product - Infrastructure as Code described CI/CD.
 ## Epics
 * Deploy Jenkins
 * Describe pipelines
