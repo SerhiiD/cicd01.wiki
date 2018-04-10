@@ -1,9 +1,13 @@
 # Expected product - fully automated CI/CD infrastructure set up
 ## Epics
-* ECS cluster set up
-* ECR set up
-* Configure Jenkins
-* Set up Jenkins container
-* Quality gate infrastructure configuration
+* Describe pipelines
+* Deploy Jenkins
+* Deploy quality gate infrastructure
+
+## Deploy Jenkins
+### User stories
+* Create ECS cluster
+* Create ECR
+
 
 
