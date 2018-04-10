@@ -2,7 +2,7 @@
 ## Epics
 * Deploy Jenkins
 * Describe pipelines
-* Deploy quality gate infrastructure
+* Deploy quality gates infrastructure
 
 ## Deploy Jenkins
 ### User stories
