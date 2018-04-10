@@ -4,6 +4,7 @@
 * Describe pipelines
 * Deploy quality gates infrastructure
 
+
 ## Deploy Jenkins
 ### User stories
 * Create ECR
